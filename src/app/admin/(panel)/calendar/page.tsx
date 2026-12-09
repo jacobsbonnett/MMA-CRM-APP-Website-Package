@@ -1,0 +1,15 @@
+import { PublicationForm } from "@/components/admin/app-management-forms";
+import { CalendarDays, Clock3, MapPin, Users } from "lucide-react";
+import { AdminPageHeader, EmptyState, StatusPill } from "@/components/admin/admin-shell";
+import { ClassCreateForm, Drawer } from "@/components/admin/admin-forms";
+import { getAdminList, getCoaches } from "@/lib/admin/data";
+import { isManager, requireStaff } from "@/lib/admin/auth";
+
+export default async function CalendarPage() {
+  const session=await requireStaff(); const [series,rawCoaches,modalities]=await Promise.all([getAdminList("class_series","starts_on"),getCoaches(),getAdminList("academy_modalities","name")]); const coaches=rawCoaches.map(c=>({id:String(c.id),display_name:String(c.display_name)}));
+  const visible=session.role==="coach"?series.filter(item=>(item as {coach_id:string|null}).coach_id===session.coachProfileId):series;
+  return <><AdminPageHeader eyebrow="Single source of truth" title="Class calendar" description="Public schedule, trials, attendance, and future app data begin here." actions={isManager(session.role)?<Drawer label="Create class" title="New class series"><ClassCreateForm coaches={coaches} modalities={modalities.filter(m=>m.is_active).map(m=>String(m.name))}/></Drawer>:undefined}/>
+    <nav className="admin-view-tabs" aria-label="Calendar view"><button aria-current="page">List</button><button disabled>Week</button><button disabled>Month</button><button disabled>Day</button><span>Visual views activate when dated occurrences are generated.</span></nav>
+    {visible.length?<div className="admin-card-grid">{visible.map(item=>{const row=item as {id:string;title:string;discipline:string;coach_id:string|null;starts_on:string;start_time:string;end_time:string;location:string|null;recurrence:string;capacity:number|null;is_public:boolean;is_trial_eligible:boolean;is_active:boolean;is_app?:boolean};const coach=coaches.find(c=>c.id===row.coach_id);return <article className="admin-class-card" key={row.id}><header><div><StatusPill tone={row.is_active?"green":"red"}>{row.is_active?"Active":"Inactive"}</StatusPill>{row.is_trial_eligible&&<StatusPill tone="amber">Trial eligible</StatusPill>}</div><small>{row.is_public?"Public":"Staff only"}</small></header><p>{row.discipline}</p><h2>{row.title}</h2><dl><div><CalendarDays/><dt>Starts</dt><dd>{new Intl.DateTimeFormat("en-US",{dateStyle:"medium"}).format(new Date(row.starts_on+"T12:00:00"))} · {row.recurrence.replaceAll("_"," ")}</dd></div><div><Clock3/><dt>Time</dt><dd>{row.start_time.slice(0,5)}–{row.end_time.slice(0,5)}</dd></div><div><Users/><dt>Coach / cap</dt><dd>{coach?.display_name||"Unassigned"} · {row.capacity||"Open"}</dd></div><div><MapPin/><dt>Location</dt><dd>{row.location||"Pending"}</dd></div></dl>{isManager(session.role)&&<PublicationForm id={row.id} is_public={row.is_public} is_app={row.is_app} is_active={row.is_active}/>}</article>})}</div>:<EmptyState title="No class series yet">Create the first class series. Only confirmed public occurrences should be shared with visitors.</EmptyState>}
+  </>;
+}
