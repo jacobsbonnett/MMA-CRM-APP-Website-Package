@@ -1,0 +1,16 @@
+node_modules/
+.next/
+.env*
+!.env.example
+*.tsbuildinfo
+test-results/
+playwright-report/
+artifacts/
+
+.local/
+.pnpm-store/
+
+# Isolated temporary hosting demo; the full app lives in src/.
+phone-preview/
+*.log
+
