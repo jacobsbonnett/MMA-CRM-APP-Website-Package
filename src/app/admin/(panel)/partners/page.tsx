@@ -1,0 +1,7 @@
+import { ExternalLink } from "lucide-react";
+import { AdminPageHeader, EmptyState, StatusPill } from "@/components/admin/admin-shell";
+import { Drawer, PartnerCreateForm } from "@/components/admin/admin-forms";
+import { getAdminList } from "@/lib/admin/data";
+import { requireStaff } from "@/lib/admin/auth";
+
+export default async function PartnersPage(){await requireStaff(["super_admin","admin"]);const items=await getAdminList("partners");return <><AdminPageHeader eyebrow="Relationships" title="Sponsors & partners" description="Maintain the organizations Campo MMA has approved for public association." actions={<Drawer label="Add partner" title="New sponsor or affiliate"><PartnerCreateForm/></Drawer>}/>{items.length?<div className="admin-card-grid three">{items.map(item=>{const row=item as {id:string;name:string;partner_type:string;description:string|null;website_url:string|null;is_public:boolean};return <article className="admin-partner-card" key={row.id}><StatusPill tone={row.is_public?"green":"neutral"}>{row.is_public?"Public":"Hidden"}</StatusPill><p>{row.partner_type}</p><h2>{row.name}</h2><span>{row.description||"No description added."}</span>{row.website_url&&<a href={row.website_url} target="_blank" rel="noreferrer">Visit website <ExternalLink size={14}/></a>}</article>})}</div>:<EmptyState title="No partners listed">Only add confirmed sponsors and affiliate partners.</EmptyState>}</>}
