@@ -1,0 +1,355 @@
+.trainingPage {
+  display: grid;
+  gap: 24px;
+}
+
+.trainingPage :global(.admin-table-card) {
+  min-width: 0;
+}
+
+.memberContext {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  padding: 20px 24px;
+  border: 1px solid #4a292a;
+  border-left: 4px solid #ed4e49;
+  border-radius: 9px;
+  background: #181214;
+}
+
+.memberContext p {
+  margin: 0 0 5px;
+  color: #f06a65;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+.memberContext h2 {
+  margin: 0 0 4px;
+  color: #f4f4f5;
+  font-size: 1.35rem;
+}
+
+.memberContext span:not(:global(.admin-status)) {
+  color: #aeb3bb;
+}
+
+.card,
+.trainingPage > :global(.admin-table-card) {
+  padding: 28px !important;
+  margin-top: 0 !important;
+}
+
+.card h2,
+.trainingPage > :global(.admin-table-card) h2,
+.guideHeader h2 {
+  margin: 0;
+  color: #f4f4f5;
+  font-size: clamp(1.25rem, 2vw, 1.65rem);
+  line-height: 1.15;
+}
+
+.card > p:not(.sectionEyebrow),
+.trainingPage > :global(.admin-table-card) > p {
+  color: #aeb3bb;
+  line-height: 1.65;
+}
+
+.controlGuide {
+  overflow: hidden;
+  border: 1px solid #4a292a;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #211517 0%, #141518 58%, #111316 100%);
+}
+
+.guideHeader {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 24px;
+  padding: 24px 28px 20px;
+  border-bottom: 1px solid #32272a;
+}
+
+.guideHeader > span,
+.controlLabel,
+.sectionEyebrow {
+  margin: 0;
+  color: #f06a65;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.guideHeader p {
+  max-width: 720px;
+  margin: 7px 0 0;
+  color: #b9bdc4;
+  line-height: 1.65;
+}
+
+.guideColumns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.guideColumns article {
+  min-width: 0;
+  padding: 24px 28px;
+}
+
+.guideColumns article + article {
+  border-left: 1px solid #32272a;
+}
+
+.guideColumns h3 {
+  margin: 7px 0 13px;
+  color: #f1f2f3;
+  font-size: 1rem;
+}
+
+.guideColumns ul {
+  margin: 0;
+  padding-left: 20px;
+  color: #c2c5ca;
+}
+
+.guideColumns li {
+  margin-top: 8px;
+  line-height: 1.55;
+}
+
+.boundaryNote {
+  margin: 0;
+  padding: 15px 28px;
+  border-top: 1px solid #32272a;
+  background: #0e1012a6;
+  color: #c4c7cc;
+  line-height: 1.55;
+}
+
+.boundaryNote strong {
+  color: #ff827d;
+}
+
+.progressSummary {
+  display: grid;
+  grid-template-columns: minmax(180px, 0.8fr) minmax(0, 2.2fr);
+  gap: 24px;
+  padding: 22px 24px;
+  border: 1px solid #30333a;
+  border-radius: 10px;
+  background: #111316;
+}
+
+.summaryHeading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
+  color: #b8bcc3;
+  font-size: 0.875rem;
+}
+
+.progressSummary dl {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+}
+
+.progressSummary dl > div {
+  padding: 13px 15px;
+  border: 1px solid #2d3036;
+  border-radius: 7px;
+  background: #0c0e10;
+}
+
+.progressSummary dt {
+  color: #858a93;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.progressSummary dd {
+  margin: 5px 0 0;
+  color: #f2f3f4;
+  font-size: 1.35rem;
+  font-weight: 800;
+}
+
+.progressSummary dd small {
+  color: #9ca1a9;
+  font-size: 0.75rem;
+}
+
+.twoColumn {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  align-items: start;
+}
+
+.reviewItem,
+.checkpoint,
+.listForm,
+.goalForm {
+  padding-block: 20px;
+  border-top: 1px solid #303238;
+}
+
+.reviewItem:first-of-type,
+.checkpoint:first-of-type,
+.listForm:first-of-type,
+.goalForm:first-of-type {
+  margin-top: 20px;
+}
+
+.reviewItem h3,
+.goalForm h3 {
+  color: #f0f1f2;
+  overflow-wrap: anywhere;
+}
+
+.actionRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.checkpoint > form {
+  display: grid;
+  gap: 10px;
+}
+
+.checkpoint > form > p {
+  margin: 0;
+  color: #aeb3bb;
+  line-height: 1.55;
+}
+
+.checkpoint details,
+.trainingPage details {
+  margin-top: 14px;
+}
+
+.trainingPage summary {
+  cursor: pointer;
+  color: #e5e7ea;
+  font-weight: 700;
+}
+
+.memberPicker {
+  grid-template-columns: minmax(240px, 1fr) auto;
+  align-items: end;
+  padding: 18px;
+  border: 1px solid #30333a;
+  border-radius: 9px;
+  background: #111316;
+}
+
+.trainingPage :global(.admin-form) label,
+.memberPicker label {
+  display: grid;
+  gap: 8px;
+  color: #c8cbd0;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.trainingPage :global(.admin-form) label input:not([type="checkbox"]),
+.trainingPage :global(.admin-form) label select,
+.trainingPage :global(.admin-form) label textarea,
+.memberPicker label select {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid #3b3f46;
+  border-radius: 5px;
+  background: #0c0e10;
+  color: #f2f3f4;
+  padding: 10px 12px;
+  font: inherit;
+}
+
+.trainingPage :global(.admin-form) label textarea {
+  min-height: 105px;
+  resize: vertical;
+}
+
+.trainingPage :global(.admin-form) label input:focus-visible,
+.trainingPage :global(.admin-form) label select:focus-visible,
+.trainingPage :global(.admin-form) label textarea:focus-visible {
+  border-color: #f06a65;
+  outline: 2px solid #f06a654d;
+  outline-offset: 1px;
+}
+
+.goalForm {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 18px !important;
+}
+
+.goalForm h3,
+.goalForm button {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 1050px) {
+  .progressSummary {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .guideHeader {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .twoColumn {
+    grid-template-columns: 1fr;
+  }
+
+  .progressSummary dl {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .memberContext {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .guideHeader,
+  .guideColumns article,
+  .boundaryNote,
+  .card,
+  .trainingPage > :global(.admin-table-card) {
+    padding-inline: 20px !important;
+  }
+
+  .guideColumns,
+  .goalForm,
+  .memberPicker {
+    grid-template-columns: 1fr;
+  }
+
+  .guideColumns article + article {
+    border-top: 1px solid #32272a;
+    border-left: 0;
+  }
+
+  .progressSummary dl {
+    grid-template-columns: 1fr 1fr;
+  }
+}
