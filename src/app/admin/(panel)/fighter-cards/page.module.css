@@ -1,0 +1,285 @@
+.controlGuide {
+  margin-bottom: 24px;
+  overflow: hidden;
+  border: 1px solid #4a292a;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #211517 0%, #141518 58%, #111316 100%);
+}
+
+.memberContext {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  margin-bottom: 24px;
+  padding: 20px 24px;
+  border: 1px solid #4a292a;
+  border-left: 4px solid #ed4e49;
+  border-radius: 9px;
+  background: #181214;
+}
+
+.memberContext p {
+  margin: 0 0 5px;
+  color: #f06a65;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+.memberContext h2 {
+  margin: 0 0 4px;
+  color: #f4f4f5;
+  font-size: 1.35rem;
+}
+
+.memberContext span:not(:global(.admin-status)) {
+  color: #aeb3bb;
+}
+
+.guideHeader {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 24px;
+  padding: 24px 28px 20px;
+  border-bottom: 1px solid #32272a;
+}
+
+.guideHeader > span,
+.sectionEyebrow,
+.controlLabel {
+  color: #f06a65;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.guideHeader h2,
+.managementCard h2,
+.reviewCard h2 {
+  margin: 0;
+  color: #f4f4f5;
+  font-size: clamp(1.25rem, 2vw, 1.65rem);
+  line-height: 1.15;
+}
+
+.guideHeader p {
+  max-width: 720px;
+  margin: 7px 0 0;
+  color: #b9bdc4;
+  line-height: 1.65;
+}
+
+.guideColumns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.guideColumns article {
+  min-width: 0;
+  padding: 24px 28px;
+}
+
+.guideColumns article + article {
+  border-left: 1px solid #32272a;
+}
+
+.guideColumns h3 {
+  margin: 7px 0 13px;
+  color: #f1f2f3;
+  font-size: 1rem;
+}
+
+.guideColumns ul {
+  margin: 0;
+  padding-left: 20px;
+  color: #c2c5ca;
+}
+
+.guideColumns li {
+  margin-top: 8px;
+  line-height: 1.55;
+}
+
+.recordNote {
+  margin: 0;
+  padding: 15px 28px;
+  border-top: 1px solid #32272a;
+  background: #0e1012a6;
+  color: #c4c7cc;
+  line-height: 1.55;
+}
+
+.recordNote strong {
+  color: #ff827d;
+}
+
+.reviewCard {
+  padding: 26px 28px;
+}
+
+.reviewCard > p {
+  margin: 8px 0 22px;
+  color: #aeb3bb;
+  line-height: 1.6;
+}
+
+.result {
+  padding: 20px 0;
+  border-top: 1px solid #303238;
+}
+
+.result h3 {
+  overflow-wrap: anywhere;
+}
+
+.reviewActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.managementGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 24px;
+  align-items: start;
+}
+
+.managementCard {
+  min-width: 0;
+  padding: 28px;
+}
+
+.managementCard h2 {
+  margin-top: 8px;
+}
+
+.managementCard > p:not(.sectionEyebrow) {
+  color: #aeb3bb;
+  line-height: 1.65;
+}
+
+.managementCard form {
+  margin-top: 22px;
+}
+
+.managementCard label,
+.reviewCard label {
+  display: grid;
+  gap: 8px;
+  color: #c8cbd0;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.managementCard label input,
+.managementCard label select,
+.managementCard label textarea,
+.reviewCard label input,
+.reviewCard label select,
+.reviewCard label textarea {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid #3b3f46;
+  border-radius: 5px;
+  background: #0c0e10;
+  color: #f2f3f4;
+  padding: 10px 12px;
+  font: inherit;
+}
+
+.managementCard label textarea,
+.reviewCard label textarea {
+  min-height: 105px;
+  resize: vertical;
+}
+
+.managementCard label input:focus-visible,
+.managementCard label select:focus-visible,
+.managementCard label textarea:focus-visible,
+.reviewCard label input:focus-visible,
+.reviewCard label select:focus-visible,
+.reviewCard label textarea:focus-visible {
+  border-color: #f06a65;
+  outline: 2px solid #f06a654d;
+  outline-offset: 1px;
+}
+
+.currentValues {
+  padding: 13px 15px;
+  border: 1px solid #30333a;
+  border-radius: 7px;
+  background: #0e1012;
+  overflow-wrap: anywhere;
+}
+
+.currentValues strong {
+  color: #e7e8ea;
+}
+
+.editionList {
+  margin: 18px 0 4px;
+  padding: 13px 15px;
+  border: 1px solid #30333a;
+  border-radius: 7px;
+  background: #0e1012;
+}
+
+.editionList summary {
+  cursor: pointer;
+  color: #e7e8ea;
+  font-weight: 700;
+}
+
+.editionList p {
+  color: #b7bbc2;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.grantCard {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 900px) {
+  .guideHeader {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .managementGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .grantCard {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 650px) {
+  .memberContext {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .guideHeader,
+  .guideColumns article,
+  .recordNote,
+  .reviewCard,
+  .managementCard {
+    padding-inline: 20px;
+  }
+
+  .guideColumns {
+    grid-template-columns: 1fr;
+  }
+
+  .guideColumns article + article {
+    border-top: 1px solid #32272a;
+    border-left: 0;
+  }
+}
