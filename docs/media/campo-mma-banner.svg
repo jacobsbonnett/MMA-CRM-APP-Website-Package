@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+<title id="title">Campo MMA — Total Dominion</title><desc id="desc">Red and black Campo MMA repository banner. One academy. One connected platform. Member app, academy CRM, and public website.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08090d"/><stop offset="1" stop-color="#1d090f"/></linearGradient><linearGradient id="red"><stop stop-color="#ef233c"/><stop offset="1" stop-color="#8d0a1c"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".025"/></pattern></defs>
+<rect width="1280" height="420" rx="20" fill="url(#bg)"/><rect width="1280" height="420" rx="20" fill="url(#grid)"/>
+<path d="M1020 0h110L900 420H790zM1190 0h50l-230 420h-50z" fill="#ed1836" opacity=".09"/><rect x="0" y="0" width="8" height="420" fill="url(#red)"/>
+<text x="64" y="65" fill="#ef4056" font-family="Arial,sans-serif" font-size="14" letter-spacing="5" font-weight="700">THE CAMPO MMA PLATFORM</text>
+<text x="58" y="177" fill="#f5f5f7" font-family="Arial Black,Arial,sans-serif" font-size="99" font-weight="900" letter-spacing="-4">CAMPO <tspan fill="#ef233c">MMA</tspan></text>
+<rect x="64" y="204" width="65" height="4" fill="#ef233c"/><text x="148" y="217" fill="#e2dfe4" font-family="Arial,sans-serif" font-size="23" letter-spacing="8" font-weight="700">TOTAL DOMINION</text>
+<text x="64" y="267" fill="#b2b2be" font-family="Arial,sans-serif" font-size="21">One academy. One connected platform.</text>
+<g font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2"><rect x="64" y="307" width="191" height="44" rx="7" fill="#eb233c"/><text x="85" y="335" fill="#fff">MEMBER APP</text><rect x="269" y="307" width="191" height="44" rx="7" fill="#17141b" stroke="#74303a"/><text x="292" y="335" fill="#f0e7e9">ACADEMY CRM</text><rect x="474" y="307" width="191" height="44" rx="7" fill="#17141b" stroke="#74303a"/><text x="497" y="335" fill="#f0e7e9">PUBLIC WEBSITE</text></g>
+<g transform="translate(1040 191)"><circle r="111" fill="#110b10" stroke="#62212e" stroke-width="2"/><circle r="95" fill="none" stroke="#d1243d" stroke-dasharray="2 12"/><path d="M-40-49h80v26H13v83h-26v-83h-27z" fill="url(#red)"/><path d="M-61-66h122v7H-61zM-37 76h74v5h-74z" fill="#ec354e"/><text x="0" y="114" fill="#a5a0a9" font-family="Arial,sans-serif" font-size="10" letter-spacing="4" text-anchor="middle">BUILT TO PROGRESS</text></g>
+<text x="64" y="389" fill="#76737f" font-family="Arial,sans-serif" font-size="11" letter-spacing="3">TRANSFORMATION / BELONGING / PURPOSE</text>
+</svg>
